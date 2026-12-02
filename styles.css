@@ -197,6 +197,17 @@ body {
   font-size: 0.85rem;
 }
 
+.notice-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 24px;
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+  font-size: 1.05rem;
+  color: var(--text-primary);
+}
+
 /* Separate Booking Contact Section */
 .booking-section {
   background: var(--surface);
